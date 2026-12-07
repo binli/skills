@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Export a Lenovo Community thread or board listing as JSON (Python 3)."""
 # Example usage:
-# python3 ~/lenovo-forums.py 'https://forums.lenovo.com/t5/Ubuntu/x1-Gen-14-Linux-Ubuntu-webcam-not-working/m-p/10043740' -o webcam-thread.json
+# python3 "$skill_dir/scripts/lenovo-forums.py" 'https://forums.lenovo.com/t5/Ubuntu/x1-Gen-14-Linux-Ubuntu-webcam-not-working/m-p/10043740' -o webcam-thread.json
 
 import argparse
 import base64

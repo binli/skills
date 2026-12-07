@@ -3,10 +3,10 @@ name: lenovo-forums
 description: Read Lenovo Community threads and board listings from forums.lenovo.com links. Use for requests to summarize a discussion, analyze an error in a linked or latest reply, or find and export topics from a Lenovo forum board.
 ---
 
-Run the local Python 3 reader with the supplied HTTPS forum URL as one quoted argument. It handles pagination and returns JSON; fetching the web page directly usually returns only the JavaScript shell.
+Run the bundled Python 3 reader with the supplied HTTPS forum URL as one quoted argument. Set `skill_dir` to the absolute **Base directory** reported when this skill loads. Run from the caller's working directory so relative output paths resolve there. The reader handles pagination and returns JSON; fetching the web page directly usually returns only the JavaScript shell.
 
 ```bash
-python3 "scripts/lenovo-forums.py" "$url"
+python3 "$skill_dir/scripts/lenovo-forums.py" "$url"
 ```
 
 For an export, add `-o "$output"`. For a large board, filter the JSON locally instead of putting the entire listing in the conversation.
